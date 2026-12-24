@@ -1,0 +1,128 @@
+{
+  "protocol": "papyron.work/3",
+  "dataset": "PHercParis4/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+  "dataset_revision": [
+    "b303c39ffd62a4e1026c6cfcbe664e7f1ed0019823750511fe3c42205fa538aa",
+    "8fa1c83b1d27a5b096307aae149402affdb5a97e6325535a0300636a09ea2f7c"
+  ],
+  "crop_sha256": "ee16ac3e434a5f5c185298e800b3ab76f13d1f3436e4c54c6594590eafd9f197",
+  "chunks": {
+    "2/74/32/32": {
+      "etag": "\"8fed65f8d75083507ac0da0bb2438eb4\"",
+      "sha256": "9bc7cd5bf9c9995cb24f21927f03c0812c6a43d051072c17447b339e8a466df7"
+    },
+    "2/74/32/33": {
+      "etag": "\"5a1708b98be83880085f9d897360e261\"",
+      "sha256": "33a78d692fec137b3ac625c28f589c8e706a96af6f115656d9d775cb03f8304e"
+    },
+    "2/74/33/32": {
+      "etag": "\"a72f38b0cace2ea160f88368db6a441a\"",
+      "sha256": "a74d3c2475c890f76b053057b6294a5ec41b765802867502396e4abbcd5ed901"
+    },
+    "2/74/33/33": {
+      "etag": "\"b7926c9462b220afaf9debbaf5ef7853\"",
+      "sha256": "ae9c42f26bf57303c9f23e1471cf324abe2aca6b616aa5da26275c79d01f41b1"
+    },
+    "2/75/32/32": {
+      "etag": "\"6a8d26da05c2cd2537b6fddc33a69c89\"",
+      "sha256": "769578c26a95eee85164d2a52adf7d2f3b5aec0f8a39d667c1f24c886a3adda8"
+    },
+    "2/75/32/33": {
+      "etag": "\"e443e1294ebb4eaf30d7b11039b4b4de\"",
+      "sha256": "bc4f263233e4515956abded9f8c11335022160720ffd86d57d30aa5557a9ecd0"
+    },
+    "2/75/33/32": {
+      "etag": "\"8787bdc08980c584cfee8ce9c733cd2f\"",
+      "sha256": "3e25070e690fb399ab58fa4d27cf707985017e9e5161f0a41525b6451efa0a6d"
+    },
+    "2/75/33/33": {
+      "etag": "\"6c7444b286b869489e8b37b153d3ee06\"",
+      "sha256": "2e2c6eda2b4be651cba1052edcef08769278603fdaad8449a7015a5ea10b68fc"
+    }
+  },
+  "level": 2,
+  "axes": "zyx",
+  "voxel_um": 9.6,
+  "crop_origin": [
+    9472,
+    4096,
+    4096
+  ],
+  "crop_shape": [
+    288,
+    192,
+    192
+  ],
+  "origin_global": [
+    9472,
+    4096,
+    4096
+  ],
+  "context_shape": [
+    192,
+    192,
+    192
+  ],
+  "partition": {
+    "num_parts": 2,
+    "part_id": 0
+  },
+  "model": "scrollprize/surface_recto",
+  "model_revision": "86f026f8be537db336e2854650db0b40c004ad49",
+  "model_files": {
+    "checkpoint_final.pth": "2e7e4be80b2e3640ad5cf6bbf84628808c67bf6ef955288b27c2b34be80c776f",
+    "plans.json": "5206e47554c37403e7152ed85f19efb3bf095522544f20677e6ae963d53b080a",
+    "dataset.json": "84a033feb6fa782f9be44c3b08750435cd319ccd60b6ec7d5d0fe7ace03bfdbb"
+  },
+  "villa_revision": "ecd2c46e6d4c97efb8f18b3b1e0af4cb5f66e3ce",
+  "device": "cpu",
+  "tta": false,
+  "native_conv3d": false,
+  "precision": "float32",
+  "stored_logits": "float16",
+  "input_store": "scan.npy",
+  "input_dtype": "uint8",
+  "model_source": "https://huggingface.co/scrollprize/surface_recto/tree/86f026f8be537db336e2854650db0b40c004ad49",
+  "preprocessing": {
+    "name": "CTNormalization",
+    "clip": [
+      44,
+      236
+    ],
+    "mean": 129.09779357910156,
+    "std": 42.188316345214844
+  },
+  "aggregation": {
+    "mode": "binary",
+    "weights": "Villa Gaussian",
+    "sigma_scale": 8,
+    "overlap": 0.5
+  },
+  "artifacts": [
+    "logits.npy",
+    "result.json"
+  ],
+  "validation": "Verify all checksums, coordinate coverage, finite two-channel logits and bitwise reconstructed output.",
+  "campaign": "paris4-cpu-v3",
+  "id": "paris4-cpu-v3-0",
+  "region": "9472:9664,4096:4288,4096:4288",
+  "input_sha256": "b303c39ffd62a4e1026c6cfcbe664e7f1ed0019823750511fe3c42205fa538aa",
+  "execution": "slab64MiB",
+  "resources": {
+    "ram_mib": 4608,
+    "disk_mib": 1024
+  },
+  "dependencies": {
+    "torch": "2.14.1",
+    "dynamic-network-architectures": "0.4.5"
+  },
+  "provenance": [
+    "work",
+    "input_sha256",
+    "model_files",
+    "logits_sha256",
+    "coordinates",
+    "device"
+  ]
+}

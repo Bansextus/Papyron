@@ -1,0 +1,19 @@
+{
+  "download_bytes": 0,
+  "hits": 3,
+  "model_s": 1.1295527919428423,
+  "model_bytes": 0,
+  "scans": [
+    {
+      "download_bytes": 0,
+      "hits": 1,
+      "seconds": 0.012181750033050776
+    },
+    {
+      "download_bytes": 0,
+      "hits": 1,
+      "seconds": 0.009851583046838641
+    }
+  ],
+  "total_s": 1.151632959023118
+}

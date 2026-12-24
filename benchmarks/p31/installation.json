@@ -1,0 +1,45 @@
+{
+  "machine": "arm64",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.22",
+  "versions": {
+    "papyron": "0.3.1",
+    "torch": "2.14.1",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "zarr": "2.18.3",
+    "dynamic-network-architectures": "0.4.5"
+  },
+  "capabilities": {
+    "os": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "cpu": "Apple M4",
+    "physical_cores": 10,
+    "logical_cores": 10,
+    "ram_bytes": 17179869184,
+    "available_ram_bytes": 7746928640,
+    "gpu": "Apple M4",
+    "gpu_memory_bytes": null,
+    "free_disk_bytes": 203014307840,
+    "python": "3.10.22",
+    "torch": "2.14.1",
+    "torch_cpu": true,
+    "cuda": false,
+    "mps": false,
+    "backends": {
+      "cpu": "scientifically validated",
+      "mps": "temporarily unavailable",
+      "cuda": "unsupported"
+    },
+    "pressure": {
+      "memory_percent": 55.0,
+      "available_mib": 7380,
+      "cpu_percent": 20.0,
+      "free_mib": 193609,
+      "battery": 60,
+      "plugged": false
+    }
+  },
+  "reference": "54bf21915045cda8f7d5c300f97f82845e5c0af8a1fc805c9abecc7f63cb9d49",
+  "status": "Installation verified"
+}

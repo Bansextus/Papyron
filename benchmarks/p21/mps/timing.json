@@ -1,0 +1,8 @@
+{
+  "backend": "mps",
+  "fallback": false,
+  "initialization_seconds": 1.8496641250094399,
+  "inference_seconds": 17.256041374988854,
+  "driver_allocated_after_forward": 9453862912,
+  "peak_process_rss_bytes": 1060454400
+}

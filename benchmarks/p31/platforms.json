@@ -1,0 +1,108 @@
+[
+  {
+    "os": "macOS",
+    "architecture": "arm64",
+    "installation": "Installation verified",
+    "software": "Software execution verified",
+    "cpu": "Scientific equivalence verified",
+    "inference": "Scientific inference verified",
+    "environment": "native physical M4, isolated venv",
+    "metal": "Experimental",
+    "cuda": "Blocked",
+    "hardware": {
+      "os": "macOS-26.6.2-arm64-arm-64bit",
+      "architecture": "arm64",
+      "cpu": "Apple M4",
+      "physical_cores": 10,
+      "logical_cores": 10,
+      "ram_bytes": 17179869184,
+      "available_ram_bytes": 7746928640,
+      "gpu": "Apple M4",
+      "gpu_memory_bytes": null,
+      "free_disk_bytes": 203014307840,
+      "python": "3.10.22",
+      "torch": "2.14.1",
+      "torch_cpu": true,
+      "cuda": false,
+      "mps": false,
+      "backends": {
+        "cpu": "scientifically validated",
+        "mps": "temporarily unavailable",
+        "cuda": "unsupported"
+      },
+      "pressure": {
+        "memory_percent": 55.0,
+        "available_mib": 7380,
+        "cpu_percent": 20.0,
+        "free_mib": 193609,
+        "battery": 60,
+        "plugged": false
+      }
+    },
+    "limitations": [
+      "One computer only",
+      "MPS layout discrepancy",
+      "Independent high-memory native CPU control pending"
+    ]
+  },
+  {
+    "os": "macOS",
+    "architecture": "x86_64",
+    "installation": "Blocked",
+    "software": "Not tested",
+    "cpu": "Not tested",
+    "inference": "Not tested",
+    "environment": "Not tested",
+    "metal": "Not tested",
+    "cuda": "Not tested",
+    "hardware": null,
+    "limitations": [
+      "No matching torch 2.14.1 CPython 3.10 Intel macOS wheel"
+    ]
+  },
+  {
+    "os": "Windows",
+    "architecture": "x86_64",
+    "installation": "Not tested",
+    "software": "Not tested",
+    "cpu": "Not tested",
+    "inference": "Not tested",
+    "environment": "Not tested",
+    "metal": "Not tested",
+    "cuda": "Not tested",
+    "hardware": null,
+    "limitations": [
+      "No independent runner available"
+    ]
+  },
+  {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "installation": "Not tested",
+    "software": "Not tested",
+    "cpu": "Not tested",
+    "inference": "Not tested",
+    "environment": "Not tested",
+    "metal": "Not tested",
+    "cuda": "Not tested",
+    "hardware": null,
+    "limitations": [
+      "No independent runner available"
+    ]
+  },
+  {
+    "os": "Linux",
+    "architecture": "arm64",
+    "installation": "Not tested",
+    "software": "Not tested",
+    "cpu": "Not tested",
+    "inference": "Not tested",
+    "environment": "Not tested",
+    "metal": "Not tested",
+    "cuda": "Not tested",
+    "hardware": null,
+    "limitations": [
+      "No independent runner available"
+    ]
+  }
+]

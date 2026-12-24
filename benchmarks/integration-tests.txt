@@ -1,0 +1,6 @@
+test_two_runs (test_baseline.RealBaseline) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.141s
+
+OK

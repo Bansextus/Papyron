@@ -1,0 +1,6 @@
+*
+!pyproject.toml
+!requirements-*.txt
+!papyron
+!papyron_core
+**/__pycache__

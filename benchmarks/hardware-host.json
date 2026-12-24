@@ -1,0 +1,17 @@
+{
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "architecture": "arm64",
+  "cpu": "Apple M4",
+  "physical_cores": 10,
+  "logical_cores": 10,
+  "ram_bytes": 17179869184,
+  "available_ram_bytes": 4941807616,
+  "gpu": "Apple M4",
+  "gpu_memory_bytes": null,
+  "free_disk_bytes": 205885538304,
+  "python": "3.10.22",
+  "torch": "2.14.1",
+  "torch_cpu": true,
+  "cuda": false,
+  "mps": true
+}

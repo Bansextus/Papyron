@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "dataset": "PHercParis4/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+  "level": 2,
+  "axes": "zyx",
+  "spacing_um": [
+    9.6,
+    9.6,
+    9.6
+  ],
+  "region": [
+    [
+      9472,
+      9664
+    ],
+    [
+      4096,
+      4288
+    ],
+    [
+      4096,
+      4288
+    ]
+  ],
+  "model": "scrollprize/surface_recto",
+  "revision": "86f026f8be537db336e2854650db0b40c004ad49",
+  "checkpoint_sha256": "2e7e4be80b2e3640ad5cf6bbf84628808c67bf6ef955288b27c2b34be80c776f",
+  "partition": {
+    "num_parts": 1,
+    "part_id": 0
+  },
+  "backend": "cpu",
+  "inputs": [
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/74/32/32",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/74/32/33",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/74/33/32",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/74/33/33",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/75/32/32",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/75/32/33",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/75/33/32",
+    "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/2/75/33/33"
+  ],
+  "expected_outputs": [
+    "foreground.npy",
+    "inspection.png",
+    "provenance.json",
+    "benchmark.json",
+    "benchmark.md"
+  ],
+  "provenance": {
+    "scan_manifest": "../benchmarks/input.json",
+    "scan_sha256": "b303c39ffd62a4e1026c6cfcbe664e7f1ed0019823750511fe3c42205fa538aa",
+    "precision": "float32",
+    "tta": false,
+    "normalization": "CTNormalization",
+    "terms": "CC-BY-NC-4.0"
+  }
+}

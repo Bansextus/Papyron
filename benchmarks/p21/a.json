@@ -1,0 +1,165 @@
+{
+  "dataset": "PHercParis4/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+  "metadata": {
+    "shape": [
+      18946,
+      8174,
+      8174
+    ],
+    "chunks": [
+      128,
+      128,
+      128
+    ],
+    "dtype": "|u1",
+    "fill_value": 0,
+    "order": "C",
+    "filters": null,
+    "dimension_separator": "/",
+    "compressor": null,
+    "zarr_format": 2
+  },
+  "multiscales": {
+    "multiscales": [
+      {
+        "axes": [
+          {
+            "name": "z",
+            "type": "space"
+          },
+          {
+            "name": "y",
+            "type": "space"
+          },
+          {
+            "name": "x",
+            "type": "space"
+          }
+        ],
+        "datasets": [
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "0"
+          },
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  2.0,
+                  2.0,
+                  2.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "1"
+          },
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  4.0,
+                  4.0,
+                  4.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "2"
+          },
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  8.0,
+                  8.0,
+                  8.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "3"
+          },
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  16.0,
+                  16.0,
+                  16.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "4"
+          },
+          {
+            "coordinateTransformations": [
+              {
+                "scale": [
+                  32.0,
+                  32.0,
+                  32.0
+                ],
+                "type": "scale"
+              }
+            ],
+            "path": "5"
+          }
+        ],
+        "name": "/",
+        "version": "0.4"
+      }
+    ]
+  },
+  "region": "9472:9664,4096:4288,4096:4288",
+  "level": 2,
+  "voxel_um": 9.6,
+  "chunks": {
+    "2/74/32/32": {
+      "etag": "\"8fed65f8d75083507ac0da0bb2438eb4\"",
+      "sha256": "9bc7cd5bf9c9995cb24f21927f03c0812c6a43d051072c17447b339e8a466df7"
+    },
+    "2/74/32/33": {
+      "etag": "\"5a1708b98be83880085f9d897360e261\"",
+      "sha256": "33a78d692fec137b3ac625c28f589c8e706a96af6f115656d9d775cb03f8304e"
+    },
+    "2/74/33/32": {
+      "etag": "\"a72f38b0cace2ea160f88368db6a441a\"",
+      "sha256": "a74d3c2475c890f76b053057b6294a5ec41b765802867502396e4abbcd5ed901"
+    },
+    "2/74/33/33": {
+      "etag": "\"b7926c9462b220afaf9debbaf5ef7853\"",
+      "sha256": "ae9c42f26bf57303c9f23e1471cf324abe2aca6b616aa5da26275c79d01f41b1"
+    },
+    "2/75/32/32": {
+      "etag": "\"6a8d26da05c2cd2537b6fddc33a69c89\"",
+      "sha256": "769578c26a95eee85164d2a52adf7d2f3b5aec0f8a39d667c1f24c886a3adda8"
+    },
+    "2/75/32/33": {
+      "etag": "\"e443e1294ebb4eaf30d7b11039b4b4de\"",
+      "sha256": "bc4f263233e4515956abded9f8c11335022160720ffd86d57d30aa5557a9ecd0"
+    },
+    "2/75/33/32": {
+      "etag": "\"8787bdc08980c584cfee8ce9c733cd2f\"",
+      "sha256": "3e25070e690fb399ab58fa4d27cf707985017e9e5161f0a41525b6451efa0a6d"
+    },
+    "2/75/33/33": {
+      "etag": "\"6c7444b286b869489e8b37b153d3ee06\"",
+      "sha256": "2e2c6eda2b4be651cba1052edcef08769278603fdaad8449a7015a5ea10b68fc"
+    }
+  },
+  "scan_sha256": "b303c39ffd62a4e1026c6cfcbe664e7f1ed0019823750511fe3c42205fa538aa",
+  "download_seconds": 2.5693075829185545,
+  "download_bytes": 16780519
+}

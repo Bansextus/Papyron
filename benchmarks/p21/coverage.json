@@ -1,0 +1,7 @@
+{
+  "patch_logits_identical": true,
+  "voxels": 10616832,
+  "covered": 10616832,
+  "overlap_voxels": 3538944,
+  "patch_voxels": 14155776
+}

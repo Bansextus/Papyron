@@ -1,0 +1,22 @@
+{
+  "download_bytes": 819330325,
+  "hits": 0,
+  "checkpoint_verification_s": 1.125378958065994,
+  "model_s": 102.779890374979,
+  "model_bytes": 819330325,
+  "scans": [
+    {
+      "download_bytes": 16780519,
+      "hits": 0,
+      "metadata_s": 0.19015508308075368,
+      "seconds": 5.977202459005639
+    },
+    {
+      "download_bytes": 8391911,
+      "hits": 8,
+      "metadata_s": 0.21502141701057553,
+      "seconds": 3.371111125103198
+    }
+  ],
+  "total_s": 112.12838495802134
+}

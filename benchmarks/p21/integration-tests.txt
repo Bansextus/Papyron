@@ -1,0 +1,11 @@
+test_two_runs (test_baseline.RealBaseline) ... ok
+test_native_vs_slab_full_model (test_p21_model.ModelEquivalence) ... ok
+test_float32_cpu_control (test_p21_partition.OfficialArtifacts) ... ok
+test_native_partition_and_global_origins (test_p21_partition.OfficialArtifacts) ... ok
+test_partition_reproduction (test_p21_partition.OfficialArtifacts) ... ok
+test_patch_repeated_in_multi (test_p21_partition.OfficialArtifacts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.241s
+
+OK

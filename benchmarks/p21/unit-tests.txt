@@ -1,0 +1,20 @@
+test_bounds (test_engine.EngineTests) ... ok
+test_command (test_engine.EngineTests) ... {"error": "CUDA unavailable"}
+ok
+test_hardware (test_engine.EngineTests) ... ok
+test_invalid_output (test_engine.EngineTests) ... ok
+test_metadata (test_engine.EngineTests) ... ok
+test_model_integrity (test_engine.EngineTests) ... ok
+test_reference_command (test_engine.EngineTests) ... ok
+test_report (test_engine.EngineTests) ... ok
+test_slab_convolution_matches_native (test_engine.EngineTests) ... ok
+test_artifact_parser (test_p21.ComparisonTests) ... ok
+test_grid_coverage (test_p21.ComparisonTests) ... ok
+test_slabs (test_p21.ComparisonTests) ... ok
+test_softmax_and_interval (test_p21.ComparisonTests) ... ok
+test_unit_roundtrip_and_origin (test_p21.ComparisonTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.446s
+
+OK

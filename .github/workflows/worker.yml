@@ -1,0 +1,29 @@
+name: Portable worker
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  software:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - if: runner.os != 'macOS'
+        run: python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.1+cpu torchvision==0.29.2+cpu
+      - run: python -m pip install -r requirements-worker.txt .
+      - run: python scripts/p31_install.py > installation.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: installation-${{ matrix.os }}
+          path: installation.json
+          retention-days: 5
+      - run: papyron devices
+      - run: papyron work inspect docs/work-p3-0.json
+      - run: python -m unittest discover -s tests/unit -v

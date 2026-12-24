@@ -1,0 +1,15 @@
+test_two_runs (test_baseline.RealBaseline) ... ok
+test_native_vs_slab_full_model (test_p21_model.ModelEquivalence) ... ok
+test_float32_cpu_control (test_p21_partition.OfficialArtifacts) ... ok
+test_native_partition_and_global_origins (test_p21_partition.OfficialArtifacts) ... ok
+test_partition_reproduction (test_p21_partition.OfficialArtifacts) ... ok
+test_patch_repeated_in_multi (test_p21_partition.OfficialArtifacts) ... ok
+test_cpu_reconstruction (test_p3.CampaignTests) ... ok
+test_verified_assignments (test_p3.CampaignTests) ... ok
+test_exchange_rejects_duplicate_and_modified (test_p31.PortableCampaign) ... ok
+test_portable_aggregation (test_p31.PortableCampaign) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 22.664s
+
+OK

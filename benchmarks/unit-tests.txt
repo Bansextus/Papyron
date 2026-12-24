@@ -1,0 +1,15 @@
+test_bounds (test_engine.EngineTests) ... ok
+test_command (test_engine.EngineTests) ... {"error": "CUDA unavailable"}
+ok
+test_hardware (test_engine.EngineTests) ... ok
+test_invalid_output (test_engine.EngineTests) ... ok
+test_metadata (test_engine.EngineTests) ... ok
+test_model_integrity (test_engine.EngineTests) ... ok
+test_reference_command (test_engine.EngineTests) ... ok
+test_report (test_engine.EngineTests) ... ok
+test_slab_convolution_matches_native (test_engine.EngineTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.280s
+
+OK

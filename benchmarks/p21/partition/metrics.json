@@ -1,0 +1,41 @@
+{
+  "all": {
+    "count": 10616832,
+    "differing": 0,
+    "differing_percent": 0.0,
+    "maximum": 0.0,
+    "mean": 0.0,
+    "rms": 0.0
+  },
+  "boundary": {
+    "count": 292232,
+    "differing": 0,
+    "differing_percent": 0.0,
+    "maximum": 0.0,
+    "mean": 0.0,
+    "rms": 0.0
+  },
+  "high_probability": {
+    "count": 481169,
+    "differing": 0,
+    "differing_percent": 0.0,
+    "maximum": 0.0,
+    "mean": 0.0,
+    "rms": 0.0
+  },
+  "correlation": 1.0,
+  "binary": {
+    "0.5": {
+      "intersection": 1081191,
+      "union": 1081191,
+      "dice": 1.0,
+      "iou": 1.0
+    },
+    "0.9": {
+      "intersection": 481169,
+      "union": 481169,
+      "dice": 1.0,
+      "iou": 1.0
+    }
+  }
+}

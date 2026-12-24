@@ -1,0 +1,36 @@
+test_abrupt_application_exit (test_core.CoreTests) ... ok
+test_api (test_core.CoreTests) ... ok
+test_cancel_retry (test_core.CoreTests) ... ok
+test_cli (test_core.CoreTests) ... ok
+test_crash_isolated_retry (test_core.CoreTests) ... ok
+test_download_and_repair (test_core.CoreTests) ... ok
+test_duplicate_and_restart (test_core.CoreTests) ... ok
+test_interrupted_and_invalid_result (test_core.CoreTests) ... ok
+test_policy (test_core.CoreTests) ... ok
+test_priority_fifo (test_core.CoreTests) ... ok
+test_protocol (test_core.CoreTests) ... ok
+test_bounds (test_engine.EngineTests) ... ok
+test_command (test_engine.EngineTests) ... {"error": "CUDA unavailable"}
+ok
+test_hardware (test_engine.EngineTests) ... ok
+test_invalid_output (test_engine.EngineTests) ... ok
+test_metadata (test_engine.EngineTests) ... ok
+test_model_integrity (test_engine.EngineTests) ... ok
+test_reference_command (test_engine.EngineTests) ... ok
+test_report (test_engine.EngineTests) ... ok
+test_slab_convolution_matches_native (test_engine.EngineTests) ... ok
+test_artifact_parser (test_p21.ComparisonTests) ... ok
+test_grid_coverage (test_p21.ComparisonTests) ... ok
+test_slabs (test_p21.ComparisonTests) ... ok
+test_softmax_and_interval (test_p21.ComparisonTests) ... ok
+test_unit_roundtrip_and_origin (test_p21.ComparisonTests) ... ok
+test_inflight_cancellation_and_restart (test_p31_recovery.CancelTests) ... ok
+test_container_memory (test_portability.Portable) ... ok
+test_missing_or_short_payload (test_portability.Portable) ... ok
+test_package (test_portability.Portable) ... ok
+test_synthetic_overlap (test_portability.Portable) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 8.751s
+
+OK

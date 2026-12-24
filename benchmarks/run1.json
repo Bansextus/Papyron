@@ -1,0 +1,40 @@
+{
+  "model": "scrollprize/surface_recto",
+  "revision": "86f026f8be537db336e2854650db0b40c004ad49",
+  "device": "cpu",
+  "hardware": {
+    "os": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "cpu": "Apple M4",
+    "physical_cores": 10,
+    "logical_cores": 10,
+    "ram_bytes": 17179869184,
+    "available_ram_bytes": 6151667712,
+    "gpu": "Apple M4",
+    "gpu_memory_bytes": null,
+    "free_disk_bytes": 193030856704,
+    "python": "3.10.22",
+    "torch": "2.14.1",
+    "torch_cpu": true,
+    "cuda": false,
+    "mps": false
+  },
+  "threads": 4,
+  "input_bytes": 7077888,
+  "voxels": 7077888,
+  "checkpoint_bytes": 819319514,
+  "acquisition_seconds": 2.5693075829185545,
+  "acquisition_bytes": 16780519,
+  "initialization_seconds": 0.430542292073369,
+  "inference_seconds": 60.225212165969424,
+  "output_seconds": 0.060815082979388535,
+  "voxels_per_second": 117523.67065963444,
+  "probability_range": [
+    3.439322604492645e-09,
+    0.9939273595809937
+  ],
+  "prediction_sha256": "b3e9c4056a8a24a6e533ce37a063ad5b269ddc8822b40a1960f875da1b895671",
+  "prediction_bytes": 28311680,
+  "peak_process_rss_bytes": 4471898112,
+  "peak_cuda_bytes": null
+}
